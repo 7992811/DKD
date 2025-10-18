@@ -1,0 +1,18 @@
+API base: <bound method TelegramAPIServer.api_url of TelegramAPIServer(base='https://api.telegram.org/bot{token}/{method}', file='https://api.telegram.org/file/bot{token}/{path}', is_local=False, wrap_local_file=<aiogram.client.telegram.BareFilesPathWrapper object at 0x000001F4C9415400>)>
+[retry 1] TelegramNetworkError: HTTP Client says - Request timeout error
+[retry 2] Exception: Telegram server says - Not Found
+[retry 3] Exception: Telegram server says - Not Found
+[retry 4] Exception: Telegram server says - Not Found
+[retry 5] Exception: Telegram server says - Not Found
+[retry 6] Exception: Telegram server says - Not Found
+[retry 7] Exception: Telegram server says - Not Found
+[retry 8] Exception: Telegram server says - Not Found
+API base: <bound method TelegramAPIServer.api_url of TelegramAPIServer(base='https://api.telegram.org/bot{token}/{method}', file='https://api.telegram.org/file/bot{token}/{path}', is_local=False, wrap_local_file=<aiogram.client.telegram.BareFilesPathWrapper object at 0x000002C6AD8BD010>)>
+[retry 1] TelegramNetworkError: HTTP Client says - Request timeout error
+[retry 2] Exception: Telegram server says - Not Found
+[retry 3] Exception: Telegram server says - Not Found
+[retry 4] Exception: Telegram server says - Not Found
+[retry 5] Exception: Telegram server says - Not Found
+[retry 6] Exception: Telegram server says - Not Found
+[retry 7] Exception: Telegram server says - Not Found
+[retry 8] Exception: Telegram server says - Not Found

@@ -1,0 +1,11 @@
+@echo on
+title DKD Enterprise Auto Setup (V4.1)
+setlocal
+where py >nul 2>nul || (echo [ERR] Python (py) не найден. Установи Python 3.10+ с галочкой "Add to PATH". & pause & exit /b 1)
+py -3 -m venv .venv || (echo [ERR] venv не создался & pause & exit /b 2)
+call .venv\Scripts\activate || (echo [ERR] venv не активировался & pause & exit /b 3)
+py -3 -m pip install --upgrade pip || (echo [ERR] pip upgrade fail & pause & exit /b 4)
+py -3 -m pip install -r requirements.txt || (echo [ERR] requirements fail & pause & exit /b 5)
+py -3 run_setup.py
+echo Код завершения: %ERRORLEVEL%
+pause

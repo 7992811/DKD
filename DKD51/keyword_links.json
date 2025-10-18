@@ -1,0 +1,9 @@
+{
+  "ФРС": "https://www.federalreserve.gov/",
+  "ЕЦБ": "https://www.ecb.europa.eu/",
+  "BTC": "https://www.coindesk.com/price/bitcoin/",
+  "ETH": "https://www.coindesk.com/price/ethereum/",
+  "ОФЗ": "https://russia-bonds.ru/",
+  "Brent": "https://www.investing.com/commodities/brent-oil",
+  "WTI": "https://www.investing.com/commodities/crude-oil"
+}

@@ -1,0 +1,13 @@
+2025-10-18T23:27:48.657406Z | === DKD Enterprise Setup V4.1 ===
+2025-10-18T23:28:16.655798Z | OK: .env создан
+2025-10-18T23:28:16.657645Z | $ C:\AI\Python313\python.exe -m pip install --upgrade pip
+2025-10-18T23:28:18.648914Z | $ C:\AI\Python313\python.exe -m pip install -r requirements.txt
+2025-10-18T23:28:20.415380Z | $ C:\AI\Python313\python.exe tools/healthcheck.py
+2025-10-18T23:29:10.972367Z | ERR: Проверка не пройдена (см. network.log)
+2025-10-18T23:34:48.593607Z | === DKD Enterprise Setup V4.1 ===
+2025-10-18T23:36:08.536160Z | === DKD Enterprise Setup V4.1 ===
+2025-10-18T23:36:22.185574Z | OK: .env создан
+2025-10-18T23:36:22.186469Z | $ C:\AI\DKD51\.venv\Scripts\python.exe -m pip install --upgrade pip
+2025-10-18T23:36:24.037920Z | $ C:\AI\DKD51\.venv\Scripts\python.exe -m pip install -r requirements.txt
+2025-10-18T23:36:36.483831Z | $ C:\AI\DKD51\.venv\Scripts\python.exe tools/healthcheck.py
+2025-10-18T23:37:28.101513Z | ERR: Проверка не пройдена (см. network.log)
